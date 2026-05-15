@@ -1,0 +1,27 @@
+version: "3.6"
+
+services:
+  backend:
+    build: ./backend
+    hostname: backend-host
+    volumes:
+      - ./backend:/app
+    ports:
+      - "5000:5000"
+    networks:
+      - naresh-network
+
+  frontend:
+    build: ./frontend
+    hostname: frontend-host
+    volumes:
+      - ./frontend:/app
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+    networks:
+      - naresh-network
+
+networks:
+  naresh-network:

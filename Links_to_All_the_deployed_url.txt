@@ -1,0 +1,8 @@
+task1-single-ec2-backend =http://13.61.173.3:5000/
+task1-single-ec2-frontend=http://13.61.173.3:3000/
+
+task2-separate backend=http://13.60.98.110:5000/
+task2-separate frontned=http://13.60.84.244:3000/
+
+task3-using ecr,ecs,vpc__backend=http://13.61.177.60:5000/
+task3-using ecr,ecs,vpc__frontend=http://13.61.177.60:3000/
